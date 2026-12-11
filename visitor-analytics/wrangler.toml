@@ -1,0 +1,10 @@
+name = "yejing-visitor-stats"
+main = "src/index.js"
+compatibility_date = "2026-12-11"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yejing-visitor-stats"
+database_id = "d18b96d9-2bab-40b9-bb6d-600110e6f139"
+migrations_dir = "migrations"

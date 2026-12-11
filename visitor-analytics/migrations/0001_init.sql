@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS visitors (
+  visitor_hash TEXT PRIMARY KEY NOT NULL,
+  country TEXT
+) STRICT;
+
+CREATE TABLE IF NOT EXISTS counters (
+  name TEXT PRIMARY KEY NOT NULL,
+  value INTEGER NOT NULL DEFAULT 0 CHECK (value >= 0)
+) STRICT;
+
+INSERT OR IGNORE INTO counters (name, value) VALUES ('views', 0);
